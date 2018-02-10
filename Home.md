@@ -1,6 +1,6 @@
-# My moog_hackathon_2018 party
+# Greetings from the synthesizer hackathon 
 
-This is my devlog for my weird custom synth and maybe controller/digital game created for the moog werkstatt as part of the 2018 Moog Hackathon at Georgia Tech's Center for Music Technology. 
+This is the beginnings of my devlog for my weird custom synth and maybe controller/digital game created for the moog werkstatt as part of the 2018 Moog Hackathon at Georgia Tech's Center for Music Technology. 
 
 I'm hoping to create a project that combines my interest in soft circuitry, analog synthesizers, microcontrollers, and digital games. 
 
